@@ -1,0 +1,486 @@
+/* =========================================
+   THÈME ÉDITORIAL : BORDEAUX & CRÈME
+   100 % HTML/CSS — Sans JavaScript
+========================================= */
+
+:root {
+  --bordeaux: #5b1827;
+  --bordeaux-dark: #3d0f1a;
+  --bordeaux-soft: #8a3147;
+  --cream: #faf4ef;
+  --cream-deep: #f2e8e0;
+  --ink: #2b1d20;
+  --muted: #6c5358;
+  --line: #dcc9c4;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--cream);
+  color: var(--ink);
+  line-height: 1.65;
+}
+
+/* =========================================
+   HEADER & NAVIGATION
+========================================= */
+.bandeau-editorial {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(250, 244, 239, 0.94);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--line);
+}
+
+.navigation-interne {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.signature {
+  font-family: "Bodoni Moda", serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--bordeaux);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.navigation-interne nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.4rem;
+}
+
+.navigation-interne nav a {
+  text-decoration: none;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  transition: color 0.2s ease;
+}
+
+.navigation-interne nav a:hover {
+  color: var(--bordeaux);
+}
+
+/* =========================================
+   HERO MAGAZINE
+========================================= */
+.hero-magazine {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 6rem 2rem 5rem;
+  text-align: center;
+}
+
+.ruban-decor {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--bordeaux-soft);
+  letter-spacing: 0.08em;
+  margin-bottom: 1.2rem;
+}
+
+.surtitre {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.titre-degrade {
+  font-family: "Bodoni Moda", Georgia, serif;
+  font-size: clamp(2.8rem, 7vw, 5.2rem);
+  line-height: 1.05;
+  font-weight: 700;
+  background: linear-gradient(120deg, var(--bordeaux-dark), var(--bordeaux-soft));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 1.2rem;
+}
+
+.sous-titre {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.4rem;
+  color: var(--muted);
+  max-width: 650px;
+  margin: 0 auto 2.5rem;
+}
+
+.actions-hero {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.bouton-editorial,
+.bouton-secondaire {
+  display: inline-block;
+  padding: 0.85rem 1.8rem;
+  text-decoration: none;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: all 0.2s ease;
+}
+
+.bouton-editorial {
+  background: var(--bordeaux);
+  color: var(--cream);
+  border: 1px solid var(--bordeaux);
+}
+
+.bouton-editorial:hover {
+  background: var(--bordeaux-dark);
+}
+
+.bouton-secondaire {
+  background: transparent;
+  color: var(--bordeaux);
+  border: 1px solid var(--bordeaux);
+}
+
+.bouton-secondaire:hover {
+  background: var(--cream-deep);
+}
+
+/* =========================================
+   SECTIONS / FEUILLETS
+========================================= */
+.feuillet {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 4.5rem 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.feuillet-alt {
+  background: var(--cream-deep);
+  max-width: 100%;
+}
+
+.feuillet-alt > * {
+  max-width: 1180px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.entete-rubrique {
+  margin-bottom: 2.5rem;
+}
+
+.numero-page {
+  display: block;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--bordeaux-soft);
+  margin-bottom: 0.4rem;
+}
+
+.entete-rubrique h2 {
+  font-family: "Bodoni Moda", serif;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--bordeaux);
+  font-weight: 700;
+}
+
+.texte-propos {
+  max-width: 780px;
+  display: grid;
+  gap: 1.2rem;
+  font-size: 1.02rem;
+  color: var(--ink);
+}
+
+/* =========================================
+   PARCOURS
+========================================= */
+.frise-parcours {
+  list-style: none;
+  display: grid;
+  gap: 2rem;
+}
+
+.frise-parcours li {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.frise-parcours .periode {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--bordeaux);
+  font-weight: 600;
+}
+
+.frise-parcours h3 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 1.35rem;
+  color: var(--bordeaux-dark);
+  margin-bottom: 0.4rem;
+}
+
+/* =========================================
+   FICHES PROJETS (CÔTE À CÔTE + MULTI-IMAGES)
+========================================= */
+.chronique-projets {
+  display: grid;
+  gap: 4.5rem;
+}
+
+.fiche-projet {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 2.5rem;
+  align-items: start;
+  padding-bottom: 4rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.fiche-projet:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.colonne-visuels {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.visuel-projet {
+  position: relative;
+  border: 1px solid var(--line);
+  background: var(--white);
+  padding: 0.5rem;
+}
+
+.visuel-projet img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.folio-planche {
+  display: inline-block;
+  margin-top: 0.55rem;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--bordeaux-soft);
+}
+
+.galerie-multi {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.galerie-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.galerie-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.galerie-multi figure {
+  border: 1px solid var(--line);
+  background: var(--white);
+  padding: 0.4rem;
+}
+
+.galerie-multi img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  background: var(--white);
+}
+
+.galerie-multi figcaption {
+  margin-top: 0.35rem;
+  font-size: 0.68rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  text-align: center;
+}
+
+.corps-projet h3 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 1.7rem;
+  line-height: 1.2;
+  color: var(--bordeaux);
+  margin-bottom: 1.5rem;
+}
+
+.grille-details {
+  display: grid;
+  gap: 1rem;
+}
+
+.grille-details div {
+  display: grid;
+  grid-template-columns: 145px 1fr;
+  gap: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--line);
+}
+
+.grille-details dt {
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--bordeaux-soft);
+  font-weight: 500;
+}
+
+.grille-details dd {
+  font-size: 0.94rem;
+  color: var(--ink);
+}
+
+/* =========================================
+   COMPÉTENCES
+========================================= */
+.grille-competences {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.grille-competences > div {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  padding: 1.5rem;
+}
+
+.grille-competences h3 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 1.2rem;
+  color: var(--bordeaux);
+  margin-bottom: 0.6rem;
+}
+
+.grille-competences p {
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+/* =========================================
+   CONTACT PLEIN ESPACE (SANS FORMULAIRE)
+========================================= */
+.bandeau-contact {
+  background: var(--bordeaux-dark);
+  color: var(--cream);
+  text-align: center;
+  padding: 5.5rem 2rem;
+}
+
+.bandeau-contact .ruban-decor {
+  color: #e4b7c2;
+}
+
+.bandeau-contact h2 {
+  font-family: "Bodoni Moda", serif;
+  font-size: clamp(2.2rem, 4.5vw, 3.2rem);
+  margin-bottom: 0.8rem;
+}
+
+.bandeau-contact p {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.3rem;
+  color: #ecdbe0;
+  max-width: 600px;
+  margin: 0 auto 2.2rem;
+}
+
+.liens-contact {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.liens-contact a {
+  color: var(--cream);
+  text-decoration: none;
+  border: 1px solid rgba(250, 244, 239, 0.45);
+  padding: 0.8rem 1.5rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.liens-contact a:hover {
+  background: rgba(250, 244, 239, 0.12);
+  border-color: var(--cream);
+}
+
+/* =========================================
+   PIED DE PAGE
+========================================= */
+.pied-page {
+  background: #290910;
+  color: #d9c2c8;
+  text-align: center;
+  padding: 1.4rem 2rem;
+  font-size: 0.8rem;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+@media (max-width: 980px) {
+  .fiche-projet {
+    grid-template-columns: 1fr;
+  }
+
+  .grille-competences {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .navigation-interne {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .frise-parcours li,
+  .grille-details div,
+  .galerie-2,
+  .galerie-3,
+  .grille-competences {
+    grid-template-columns: 1fr;
+  }
+}
