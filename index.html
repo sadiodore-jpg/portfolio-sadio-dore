@@ -19,10 +19,13 @@
       <nav aria-label="Navigation principale">
         <a href="#a-propos">À propos</a>
         <a href="#parcours">Parcours</a>
+        <a href="#documents">Documents</a>
         <a href="#realisations">Réalisations</a>
         <a href="#competences">Compétences</a>
+        <a href="#veille">Veille</a>
         <a href="#experiences">Expériences</a>
         <a href="#contact">Contact</a>
+        <a href="#mentions-legales">Mentions légales</a>
       </nav>
     </div>
   </header>
@@ -42,7 +45,7 @@
       </div>
     </section>
 
-    <!-- À PROPOS -->
+    <!-- À PROPOS (Présentation perso) -->
     <section id="a-propos" class="feuillet">
       <div class="entete-rubrique">
         <span class="numero-page">Page 01 · Profil</span>
@@ -96,10 +99,102 @@
       </ol>
     </section>
 
-    <!-- MES RÉALISATIONS -->
-    <section id="realisations" class="feuillet">
+    <!-- DOCUMENTS OFFICIELS (Arborescence : CV + Tableau de synthèse) -->
+    <section id="documents" class="feuillet">
       <div class="entete-rubrique">
-        <span class="numero-page">Page 03 · Preuves E5</span>
+        <span class="numero-page">Page 03 · Épreuve E5</span>
+        <h2>Documents officiels 🎀</h2>
+      </div>
+
+      <!-- CV ÉDITORIAL À MOTIFS -->
+      <article class="cv-editorial" aria-label="Curriculum Vitae de Sadio-Guirassy Dore">
+        <div class="cv-ruban-haut" aria-hidden="true">♡ · 🎀 · Carnet de candidature · 🎀 · ♡</div>
+
+        <header class="cv-entete">
+          <div>
+            <p class="cv-sur-nom">Curriculum Vitae · BTS SIO</p>
+            <h3 class="cv-nom">SADIO-GUIRASSY DORE</h3>
+            <p class="cv-accroche">Recherche de stage – BTS SIO (à partir du 16 juin)</p>
+          </div>
+          <div class="cv-actions">
+          </div>
+        </header>
+
+        <ul class="cv-coordonnees">
+          <li><strong>Tél.</strong> 07 82 28 62 21</li>
+          <li><strong>Email</strong> <a href="mailto:sadio.dore@gmail.com">sadio.dore@gmail.com</a></li>
+          <li><strong>Adresse</strong> 160 boulevard Berthier, 75017 Paris</li>
+        </ul>
+
+        <div class="cv-profil">
+          <h4>Profil</h4>
+          <p>
+            Étudiante en BTS SIO, je recherche un stage à partir du 16 juin pour mettre en pratique mes bases techniques et mon sérieux au sein de l’équipe.
+          </p>
+        </div>
+
+        <div class="cv-grille">
+          <section class="cv-bloc">
+            <h4>Compétences 🎀</h4>
+            <p><strong>Outils &amp; technique :</strong> VM, GLPI, Apache, PHP, HTML, CSS, Python, SQL, SQLite, sensibilisation aux failles XSS</p>
+            <p><strong>Qualités :</strong> ponctuelle, à l’écoute, curieuse, apprentissage rapide</p>
+          </section>
+
+          <section class="cv-bloc">
+            <h4>Formation ♡</h4>
+            <ul class="cv-liste">
+              <li><strong>BTS SIO</strong> (en cours)</li>
+              <li><strong>Baccalauréat mention bien</strong> – Lycée Elisa Lemonier (2025–2026)</li>
+              <li><strong>Brevet mention assez bien</strong> – Collège Giacometti (2022–2023)</li>
+            </ul>
+          </section>
+
+          <section class="cv-bloc">
+            <h4>Expériences 🎀</h4>
+            <ul class="cv-liste">
+              <li><strong>Stage de 3e</strong> – Carrefour City (décembre 2022)</li>
+              <li><strong>Babysitting</strong></li>
+              <li><strong>Aide aux devoirs</strong></li>
+            </ul>
+          </section>
+
+          <section class="cv-bloc">
+            <h4>Langues &amp; centres d’intérêt ♡</h4>
+            <p><strong>Langue :</strong> Français</p>
+            <p><strong>Centres d’intérêt :</strong> Couture, crochet, sport</p>
+          </section>
+        </div>
+      </article>
+
+      <div class="grille-competences cv-documents-annexes">
+        <div>
+          <h3>Fiche linux</h3>
+          <p>Fiche de 10 commandes Linux essentielles avec syntaxe et exemple</p>
+          <p class="lien-document">
+            <a href="c19-fiche-linux.pdf" class="bouton-secondaire" target="_blank" rel="noopener noreferrer">Voir le tableau</a>
+          </p>
+        </div>
+        <div>
+          <h3>Dossier LAMP &amp; GLPI</h3>
+          <p>Documentation d’installation complète du serveur web Apache, PHP, MariaDB et GLPI.</p>
+          <p class="lien-document">
+            <a href="c17-dossier-installation.pdf" class="bouton-secondaire" target="_blank" rel="noopener noreferrer">Ouvrir le PDF</a>
+          </p>
+        </div>
+        <div>
+          <h3>Présentation ITIL</h3>
+          <p>Synthèse des processus ITIL (incidents, problèmes, changements, SLA) et normes ISO.</p>
+          <p class="lien-document">
+            <a href="c2-presentation-itil.pdf" class="bouton-secondaire" target="_blank" rel="noopener noreferrer">Ouvrir le PDF</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MES RÉALISATIONS -->
+    <section id="realisations" class="feuillet feuillet-alt">
+      <div class="entete-rubrique">
+        <span class="numero-page">Page 04 · Preuves E5</span>
         <h2>Mes réalisations 🎀</h2>
       </div>
 
@@ -439,9 +534,9 @@
     </section>
 
     <!-- MES COMPÉTENCES -->
-    <section id="competences" class="feuillet feuillet-alt">
+    <section id="competences" class="feuillet">
       <div class="entete-rubrique">
-        <span class="numero-page">Page 04 · Savoir-faire</span>
+        <span class="numero-page">Page 05 · Savoir-faire</span>
         <h2>Mes compétences 🎀</h2>
       </div>
       <div class="grille-competences">
@@ -464,10 +559,36 @@
       </div>
     </section>
 
+    <!-- VEILLE TECHNO & JURIDIQUE (Arborescence) -->
+    <section id="veille" class="feuillet feuillet-alt">
+      <div class="entete-rubrique">
+        <span class="numero-page">Page 06 · Actualités</span>
+        <h2>Veille technologique &amp; juridique 🎀</h2>
+      </div>
+      <div class="grille-competences">
+        <div>
+          <h3>Veille technologique</h3>
+          <p>Suivi des évolutions sur l’IA générative encadrée, Linux (Debian, Apache) et GLPI.</p>
+        </div>
+        <div>
+          <h3>Veille juridique</h3>
+          <p>Suivi des recommandations CNIL (cookies et mesure d’audience type GA4), du RGPD et du droit à l’image.</p>
+        </div>
+        <div>
+          <h3>Outils</h3>
+          <p>Prise de notes en Markdown dans Obsidian et versionnage sur GitHub.</p>
+        </div>
+        <div>
+          <h3>Objectif</h3>
+          <p>Garder mes pratiques à jour pour proposer des services fiables, conformes et documentés.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- MES EXPÉRIENCES -->
     <section id="experiences" class="feuillet">
       <div class="entete-rubrique">
-        <span class="numero-page">Page 05 · Pratique</span>
+        <span class="numero-page">Page 07 · Pratique</span>
         <h2>Mes expériences 🎀</h2>
       </div>
       <div class="texte-propos">
@@ -491,8 +612,57 @@
       <div class="liens-contact">
         <a href="mailto:sadio.dore@gmail.com">sadio.dore@gmail.com</a>
         <a href="https://github.com/sadiodore-jpg" target="_blank" rel="noopener noreferrer">GitHub · sadiodore-jpg</a>
-        <a href="mentions-legales.html">Mentions légales &amp; RGPD</a>
+        <a href="#mentions-legales">Mentions légales &amp; RGPD</a>
       </div>
+    </section>
+
+    <!-- MENTIONS LÉGALES (ouvertes uniquement au clic, 100 % HTML/CSS) -->
+    <section id="mentions-legales" class="feuillet">
+      <details class="bloc-mentions-legales">
+        <summary class="entete-rubrique resume-mentions">
+          <div>
+            <span class="numero-page">Page 08 · Informations légales</span>
+            <h2>Mentions légales 🎀</h2>
+          </div>
+          <span class="indicateur-clic" aria-hidden="true">Cliquer pour ouvrir ▾</span>
+        </summary>
+
+        <div class="texte-propos contenu-mentions">
+          <h3>Éditeur du site</h3>
+          <p>
+            Ce site est un portfolio personnel réalisé dans le cadre de la formation
+            <strong>BTS Services Informatiques aux Organisations</strong>.<br />
+            Nom : Sadio Dore<br />
+            Statut : Étudiante en BTS SIO (EFREI, session 2027)<br />
+            Email : <a href="mailto:sadio.dore@gmail.com">sadio.dore@gmail.com</a>
+          </p>
+
+          <h3>Hébergement</h3>
+          <p>
+            Le site est hébergé par <strong>GitHub Pages</strong> (GitHub, Inc., 88 Colin P Kelly Jr St,
+            San Francisco, CA 94107, États-Unis).
+          </p>
+
+          <h3>Propriété intellectuelle</h3>
+          <p>
+            L’ensemble des contenus présents sur ce site (textes, images, documents) sont la propriété
+            de l’auteur sauf mention contraire. Toute reproduction ou diffusion sans autorisation
+            préalable est interdite.
+          </p>
+
+          <h3>Données personnelles</h3>
+          <p>
+            Ce site est entièrement statique (HTML/CSS sans JavaScript ni formulaire de contact).
+            Aucune donnée personnelle n’est collectée, enregistrée ou cédée à des tiers.
+          </p>
+
+          <h3>Responsabilité</h3>
+          <p>
+            Ce site a pour objectif de présenter les compétences et projets réalisés dans le cadre de
+            la formation BTS SIO. Les informations fournies sont indicatives et peuvent évoluer.
+          </p>
+        </div>
+      </details>
     </section>
   </main>
 

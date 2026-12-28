@@ -15,7 +15,9 @@
   --white: #ffffff;
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -214,6 +216,163 @@ body {
   gap: 1.2rem;
   font-size: 1.02rem;
   color: var(--ink);
+}
+
+/* =========================================
+   CV ÉDITORIAL À MOTIFS (Bordeaux & Crème)
+========================================= */
+.cv-editorial {
+  position: relative;
+  background-color: var(--white);
+  background-image:
+    radial-gradient(rgba(138, 49, 71, 0.14) 1px, transparent 1px),
+    radial-gradient(rgba(91, 24, 39, 0.08) 1px, var(--white) 1px);
+  background-size: 26px 26px;
+  background-position: 0 0, 13px 13px;
+  border: 1px solid var(--line);
+  outline: 6px solid var(--cream-deep);
+  outline-offset: -12px;
+  padding: 2.4rem;
+  box-shadow: 0 12px 30px rgba(61, 15, 26, 0.06);
+}
+
+.cv-ruban-haut {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  text-align: center;
+  color: var(--bordeaux-soft);
+  letter-spacing: 0.12em;
+  font-size: 0.98rem;
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px dashed var(--line);
+}
+
+.cv-entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.4rem;
+}
+
+.cv-sur-nom {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--bordeaux-soft);
+  margin-bottom: 0.35rem;
+}
+
+.cv-nom {
+  font-family: "Bodoni Moda", serif;
+  font-size: clamp(1.7rem, 3.5vw, 2.5rem);
+  color: var(--bordeaux-dark);
+  line-height: 1.1;
+}
+
+.cv-accroche {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-size: 1.25rem;
+  color: var(--bordeaux);
+  margin-top: 0.35rem;
+}
+
+.cv-coordonnees {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem 1.6rem;
+  padding: 0.95rem 1.2rem;
+  margin-bottom: 1.6rem;
+  background: var(--cream);
+  border-left: 3px solid var(--bordeaux);
+  border-top: 1px dotted var(--line);
+  border-bottom: 1px dotted var(--line);
+  font-size: 0.92rem;
+}
+
+.cv-coordonnees a {
+  color: var(--bordeaux);
+  text-decoration: none;
+}
+
+.cv-coordonnees a:hover {
+  text-decoration: underline;
+}
+
+.cv-profil {
+  background: rgba(250, 244, 239, 0.92);
+  border: 1px solid var(--line);
+  padding: 1.2rem 1.4rem;
+  margin-bottom: 1.6rem;
+}
+
+.cv-grille {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.cv-bloc {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--line);
+  padding: 1.3rem 1.4rem;
+  position: relative;
+}
+
+.cv-bloc::before {
+  content: "✦";
+  position: absolute;
+  top: 0.65rem;
+  right: 0.85rem;
+  color: var(--bordeaux-soft);
+  opacity: 0.45;
+  font-size: 0.85rem;
+}
+
+.cv-editorial h4 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 1.15rem;
+  color: var(--bordeaux);
+  margin-bottom: 0.65rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.cv-bloc p + p {
+  margin-top: 0.6rem;
+}
+
+.cv-liste {
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.94rem;
+}
+
+.cv-liste li {
+  padding-left: 1.1rem;
+  position: relative;
+}
+
+.cv-liste li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  color: var(--bordeaux-soft);
+  font-weight: 700;
+}
+
+.cv-documents-annexes {
+  margin-top: 2rem;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.lien-document {
+  margin-top: 0.8rem;
 }
 
 /* =========================================
@@ -465,8 +624,20 @@ body {
     grid-template-columns: 1fr;
   }
 
-  .grille-competences {
+  .grille-competences,
+  .cv-documents-annexes {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 780px) {
+  .cv-editorial {
+    padding: 1.4rem;
+    outline: none;
+  }
+
+  .cv-grille {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -480,7 +651,66 @@ body {
   .grille-details div,
   .galerie-2,
   .galerie-3,
-  .grille-competences {
+  .grille-competences,
+  .cv-documents-annexes {
     grid-template-columns: 1fr;
   }
+}
+
+/* =========================================
+   MENTIONS LÉGALES DÉROULANTES (100 % CSS)
+========================================= */
+.bloc-mentions-legales {
+  border: 1px solid var(--line);
+  background: var(--cream);
+  padding: 1.8rem 2rem;
+}
+
+.resume-mentions {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0;
+}
+
+.resume-mentions::-webkit-details-marker {
+  display: none;
+}
+
+.indicateur-clic {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--bordeaux);
+  border: 1px solid var(--bordeaux);
+  padding: 0.55rem 1rem;
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.resume-mentions:hover .indicateur-clic {
+  background: var(--bordeaux);
+  color: var(--cream);
+}
+
+.bloc-mentions-legales[open] .resume-mentions {
+  margin-bottom: 2rem;
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.bloc-mentions-legales[open] .indicateur-clic {
+  background: var(--bordeaux-dark);
+  border-color: var(--bordeaux-dark);
+  color: var(--cream);
+}
+
+.contenu-mentions h3 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 1.25rem;
+  color: var(--bordeaux);
+  margin-top: 0.6rem;
 }
